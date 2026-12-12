@@ -4,7 +4,7 @@ sources:
     layer: chips
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
@@ -20,7 +20,7 @@ sources:
     layer: chips
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
@@ -36,8 +36,8 @@ sources:
     layer: chips
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 174
-    success_runs: 106
+    runs: 175
+    success_runs: 107
     failure_runs: 3
     unknown_time_runs: 3
     confirmed_event_runs: 14
@@ -56,10 +56,10 @@ sources:
     layer: chips
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 13
-    failure_runs: 74
-    unknown_time_runs: 74
+    failure_runs: 75
+    unknown_time_runs: 75
     confirmed_event_runs: 2
     last_checked_at: '2026-12-12'
     last_item_count: 1
@@ -76,7 +76,7 @@ sources:
     layer: chips
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
@@ -92,10 +92,10 @@ sources:
     layer: infrastructure
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 174
-    success_runs: 172
+    runs: 175
+    success_runs: 173
     failure_runs: 2
-    unknown_time_runs: 167
+    unknown_time_runs: 168
     confirmed_event_runs: 1
     last_checked_at: '2026-12-12'
     last_item_count: 1
@@ -111,7 +111,7 @@ sources:
     layer: models
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
@@ -127,7 +127,7 @@ sources:
     layer: models
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
@@ -143,7 +143,7 @@ sources:
     layer: models
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
@@ -159,8 +159,8 @@ sources:
     layer: models
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 174
-    success_runs: 149
+    runs: 175
+    success_runs: 150
     failure_runs: 2
     unknown_time_runs: 2
     confirmed_event_runs: 24
@@ -177,7 +177,7 @@ sources:
     layer: models
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
@@ -193,7 +193,7 @@ sources:
     layer: models
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
@@ -209,7 +209,7 @@ sources:
     layer: models
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
@@ -225,7 +225,7 @@ sources:
     layer: infrastructure
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
@@ -241,7 +241,7 @@ sources:
     layer: infrastructure
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
@@ -257,7 +257,7 @@ sources:
     layer: infrastructure
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
@@ -273,7 +273,7 @@ sources:
     layer: infrastructure
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
@@ -289,7 +289,7 @@ sources:
     layer: infrastructure
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 0
     failure_runs: 7
     unknown_time_runs: 2
@@ -306,7 +306,7 @@ sources:
     layer: applications
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
@@ -322,7 +322,7 @@ sources:
     layer: applications
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
@@ -338,10 +338,10 @@ sources:
     layer: applications
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 174
-    success_runs: 172
+    runs: 175
+    success_runs: 173
     failure_runs: 2
-    unknown_time_runs: 167
+    unknown_time_runs: 168
     confirmed_event_runs: 0
     last_checked_at: '2026-12-12'
     last_item_count: 1
@@ -357,10 +357,10 @@ sources:
     layer: applications
     source_group: discovery
     first_seen_at: '2026-06-13'
-    runs: 174
-    success_runs: 171
+    runs: 175
+    success_runs: 172
     failure_runs: 3
-    unknown_time_runs: 174
+    unknown_time_runs: 175
     confirmed_event_runs: 0
     last_checked_at: '2026-12-12'
     last_item_count: 1
@@ -375,10 +375,10 @@ sources:
     layer: applications
     source_group: discovery
     first_seen_at: '2026-06-13'
-    runs: 174
-    success_runs: 171
+    runs: 175
+    success_runs: 172
     failure_runs: 3
-    unknown_time_runs: 169
+    unknown_time_runs: 170
     confirmed_event_runs: 0
     last_checked_at: '2026-12-12'
     last_item_count: 1
@@ -393,7 +393,7 @@ sources:
     layer: energy
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
@@ -409,7 +409,7 @@ sources:
     layer: energy
     source_group: capital_event
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
@@ -425,7 +425,7 @@ sources:
     layer: capital
     source_group: capital_event
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
@@ -441,7 +441,7 @@ sources:
     layer: capital
     source_group: capital_event
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
@@ -457,7 +457,7 @@ sources:
     layer: capital
     source_group: capital_event
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
@@ -473,7 +473,7 @@ sources:
     layer: capital
     source_group: capital_event
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
@@ -489,7 +489,7 @@ sources:
     layer: capital
     source_group: capital_event
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
@@ -505,7 +505,7 @@ sources:
     layer: capital
     source_group: capital_event
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
@@ -521,10 +521,10 @@ sources:
     layer: models
     source_group: discovery
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 114
-    failure_runs: 60
-    unknown_time_runs: 174
+    failure_runs: 61
+    unknown_time_runs: 175
     confirmed_event_runs: 0
     last_checked_at: '2026-12-12'
     last_item_count: 1
@@ -539,10 +539,10 @@ sources:
     layer: models
     source_group: discovery
     first_seen_at: '2026-06-13'
-    runs: 174
-    success_runs: 172
+    runs: 175
+    success_runs: 173
     failure_runs: 2
-    unknown_time_runs: 174
+    unknown_time_runs: 175
     confirmed_event_runs: 0
     last_checked_at: '2026-12-12'
     last_item_count: 1
@@ -556,16 +556,16 @@ sources:
     layer: infrastructure
     source_group: discovery
     first_seen_at: '2026-06-13'
-    runs: 174
-    success_runs: 151
+    runs: 175
+    success_runs: 152
     failure_runs: 5
     unknown_time_runs: 2
-    confirmed_event_runs: 33
+    confirmed_event_runs: 34
     last_checked_at: '2026-12-12'
     last_item_count: 1
     last_failed_count: 0
     last_unknown_time_count: 0
-    last_confirmed_event_count: 0
+    last_confirmed_event_count: 1
     recommendations:
     - 连续或累计失败偏多，建议检查 URL、超时、反爬或降级为 manual。
     last_success_at: '2026-12-12'
@@ -574,10 +574,10 @@ sources:
     layer: applications
     source_group: discovery
     first_seen_at: '2026-06-13'
-    runs: 174
-    success_runs: 163
+    runs: 175
+    success_runs: 164
     failure_runs: 3
-    unknown_time_runs: 154
+    unknown_time_runs: 155
     confirmed_event_runs: 1
     last_checked_at: '2026-12-12'
     last_item_count: 1
@@ -592,7 +592,7 @@ sources:
     layer: applications
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
@@ -608,9 +608,9 @@ sources:
     layer: applications
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 134
-    failure_runs: 10
+    failure_runs: 11
     unknown_time_runs: 21
     confirmed_event_runs: 10
     last_checked_at: '2026-12-12'
@@ -628,7 +628,7 @@ sources:
     layer: infrastructure
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
@@ -644,8 +644,8 @@ sources:
     layer: chips
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 174
-    success_runs: 172
+    runs: 175
+    success_runs: 173
     failure_runs: 2
     unknown_time_runs: 4
     confirmed_event_runs: 45
@@ -663,7 +663,7 @@ sources:
     layer: infrastructure
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
@@ -679,7 +679,7 @@ sources:
     layer: applications
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
@@ -695,7 +695,7 @@ sources:
     layer: chips
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
@@ -711,7 +711,7 @@ sources:
     layer: infrastructure
     source_group: discovery
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 110
     failure_runs: 4
     unknown_time_runs: 3
@@ -729,8 +729,8 @@ sources:
     layer: infrastructure
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 174
-    success_runs: 169
+    runs: 175
+    success_runs: 170
     failure_runs: 2
     unknown_time_runs: 2
     confirmed_event_runs: 33
@@ -747,8 +747,8 @@ sources:
     layer: infrastructure
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 174
-    success_runs: 171
+    runs: 175
+    success_runs: 172
     failure_runs: 2
     unknown_time_runs: 2
     confirmed_event_runs: 21
@@ -765,10 +765,10 @@ sources:
     layer: applications
     source_group: discovery
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 149
-    failure_runs: 25
-    unknown_time_runs: 158
+    failure_runs: 26
+    unknown_time_runs: 159
     confirmed_event_runs: 0
     last_checked_at: '2026-12-12'
     last_item_count: 1
@@ -783,10 +783,10 @@ sources:
     layer: energy
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 0
-    failure_runs: 174
-    unknown_time_runs: 174
+    failure_runs: 175
+    unknown_time_runs: 175
     confirmed_event_runs: 0
     last_checked_at: '2026-12-12'
     last_item_count: 1
@@ -802,7 +802,7 @@ sources:
     layer: models
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 28
     failure_runs: 2
     unknown_time_runs: 2
@@ -819,10 +819,10 @@ sources:
     layer: models
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 0
-    failure_runs: 173
-    unknown_time_runs: 173
+    failure_runs: 174
+    unknown_time_runs: 174
     confirmed_event_runs: 0
     last_checked_at: '2026-12-12'
     last_item_count: 1
@@ -838,10 +838,10 @@ sources:
     layer: models
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 174
-    success_runs: 171
+    runs: 175
+    success_runs: 172
     failure_runs: 2
-    unknown_time_runs: 72
+    unknown_time_runs: 73
     confirmed_event_runs: 10
     last_checked_at: '2026-12-12'
     last_item_count: 1
@@ -857,10 +857,10 @@ sources:
     layer: infrastructure
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 174
-    success_runs: 77
+    runs: 175
+    success_runs: 78
     failure_runs: 2
-    unknown_time_runs: 73
+    unknown_time_runs: 74
     confirmed_event_runs: 1
     last_checked_at: '2026-12-12'
     last_item_count: 1
@@ -876,8 +876,8 @@ sources:
     layer: chips
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 174
-    success_runs: 134
+    runs: 175
+    success_runs: 135
     failure_runs: 14
     unknown_time_runs: 15
     confirmed_event_runs: 55
@@ -896,7 +896,7 @@ sources:
     layer: chips
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 174
+    runs: 175
     success_runs: 14
     failure_runs: 2
     unknown_time_runs: 2
@@ -913,8 +913,8 @@ sources:
     layer: applications
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 171
-    success_runs: 57
+    runs: 172
+    success_runs: 58
     failure_runs: 113
     unknown_time_runs: 113
     confirmed_event_runs: 3
@@ -933,10 +933,10 @@ sources:
     layer: chips
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 171
-    success_runs: 169
+    runs: 172
+    success_runs: 170
     failure_runs: 1
-    unknown_time_runs: 170
+    unknown_time_runs: 171
     confirmed_event_runs: 0
     last_checked_at: '2026-12-12'
     last_item_count: 1
@@ -952,8 +952,8 @@ sources:
     layer: applications
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 171
-    success_runs: 103
+    runs: 172
+    success_runs: 104
     failure_runs: 1
     unknown_time_runs: 1
     confirmed_event_runs: 16
@@ -970,10 +970,10 @@ sources:
     layer: energy
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 171
+    runs: 172
     success_runs: 0
-    failure_runs: 170
-    unknown_time_runs: 170
+    failure_runs: 171
+    unknown_time_runs: 171
     confirmed_event_runs: 0
     last_checked_at: '2026-12-12'
     last_item_count: 1
@@ -989,7 +989,7 @@ sources:
     layer: capital
     source_group: capital_event
     first_seen_at: '2026-06-13'
-    runs: 171
+    runs: 172
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
@@ -1005,8 +1005,8 @@ sources:
     layer: models
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 171
-    success_runs: 148
+    runs: 172
+    success_runs: 149
     failure_runs: 2
     unknown_time_runs: 4
     confirmed_event_runs: 15
@@ -1024,10 +1024,10 @@ sources:
     layer: infrastructure
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 171
+    runs: 172
     success_runs: 0
-    failure_runs: 170
-    unknown_time_runs: 170
+    failure_runs: 171
+    unknown_time_runs: 171
     confirmed_event_runs: 0
     last_checked_at: '2026-12-12'
     last_item_count: 1
@@ -1043,8 +1043,8 @@ sources:
     layer: infrastructure
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 171
-    success_runs: 107
+    runs: 172
+    success_runs: 108
     failure_runs: 1
     unknown_time_runs: 1
     confirmed_event_runs: 13
@@ -1052,18 +1052,19 @@ sources:
     last_item_count: 2
     last_failed_count: 0
     last_unknown_time_count: 0
-    last_confirmed_event_count: 2
-    recommendations: []
+    last_confirmed_event_count: 0
+    recommendations:
+    - 近期没有 confirmed_event，继续观察，暂不降级。
     last_success_at: '2026-12-12'
   https://www.marvell.com/company/newsroom.html:
     company: Marvell Newsroom
     layer: chips
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 171
-    success_runs: 166
+    runs: 172
+    success_runs: 167
     failure_runs: 4
-    unknown_time_runs: 170
+    unknown_time_runs: 171
     confirmed_event_runs: 0
     last_checked_at: '2026-12-12'
     last_item_count: 1
@@ -1080,8 +1081,8 @@ sources:
     layer: chips
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 171
-    success_runs: 159
+    runs: 172
+    success_runs: 160
     failure_runs: 1
     unknown_time_runs: 1
     confirmed_event_runs: 15
@@ -1098,10 +1099,10 @@ sources:
     layer: applications
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 171
+    runs: 172
     success_runs: 0
-    failure_runs: 170
-    unknown_time_runs: 170
+    failure_runs: 171
+    unknown_time_runs: 171
     confirmed_event_runs: 0
     last_checked_at: '2026-12-12'
     last_item_count: 1
@@ -1117,8 +1118,8 @@ sources:
     layer: applications
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 171
-    success_runs: 103
+    runs: 172
+    success_runs: 104
     failure_runs: 1
     unknown_time_runs: 1
     confirmed_event_runs: 9
@@ -1135,8 +1136,8 @@ sources:
     layer: applications
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 171
-    success_runs: 9
+    runs: 172
+    success_runs: 10
     failure_runs: 1
     unknown_time_runs: 1
     confirmed_event_runs: 2
@@ -1153,10 +1154,10 @@ sources:
     layer: applications
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 171
-    success_runs: 169
+    runs: 172
+    success_runs: 170
     failure_runs: 1
-    unknown_time_runs: 170
+    unknown_time_runs: 171
     confirmed_event_runs: 0
     last_checked_at: '2026-12-12'
     last_item_count: 1
@@ -1172,7 +1173,7 @@ sources:
     layer: energy
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 171
+    runs: 172
     success_runs: 5
     failure_runs: 1
     unknown_time_runs: 1
@@ -1189,10 +1190,10 @@ sources:
     layer: energy
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 171
+    runs: 172
     success_runs: 0
-    failure_runs: 170
-    unknown_time_runs: 170
+    failure_runs: 171
+    unknown_time_runs: 171
     confirmed_event_runs: 0
     last_checked_at: '2026-12-12'
     last_item_count: 1
@@ -1203,4 +1204,4 @@ sources:
     - 连续或累计失败偏多，建议检查 URL、超时、反爬或降级为 manual。
     - 多次缺少发布时间，建议写专项解析器或降级为 background。
     - 近期没有 confirmed_event，继续观察，暂不降级。
-updated_at: '2026-12-12T00:56:35'
+updated_at: '2026-12-12T23:55:28'
