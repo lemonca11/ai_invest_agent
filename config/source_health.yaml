@@ -4,12 +4,12 @@ sources:
     layer: chips
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 0
     last_failed_count: 0
     last_unknown_time_count: 0
@@ -20,12 +20,12 @@ sources:
     layer: chips
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 0
     last_failed_count: 0
     last_unknown_time_count: 0
@@ -36,17 +36,17 @@ sources:
     layer: chips
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 175
-    success_runs: 107
+    runs: 176
+    success_runs: 108
     failure_runs: 3
     unknown_time_runs: 3
     confirmed_event_runs: 14
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 1
     last_failed_count: 0
     last_unknown_time_count: 0
     last_confirmed_event_count: 0
-    last_success_at: '2026-12-12'
+    last_success_at: '2026-12-13'
     recommendations:
     - 连续或累计失败偏多，建议检查 URL、超时、反爬或降级为 manual。
     - 多次缺少发布时间，建议写专项解析器或降级为 background。
@@ -56,32 +56,31 @@ sources:
     layer: chips
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 13
     failure_runs: 75
     unknown_time_runs: 75
     confirmed_event_runs: 2
-    last_checked_at: '2026-12-12'
-    last_item_count: 1
-    last_failed_count: 1
-    last_unknown_time_count: 1
+    last_checked_at: '2026-12-13'
+    last_item_count: 0
+    last_failed_count: 0
+    last_unknown_time_count: 0
     last_confirmed_event_count: 0
     recommendations:
     - 连续或累计失败偏多，建议检查 URL、超时、反爬或降级为 manual。
     - 多次缺少发布时间，建议写专项解析器或降级为 background。
-    - 近期没有 confirmed_event，继续观察，暂不降级。
     last_success_at: '2026-09-14'
   https://www.micron.com/about/press/news:
     company: Micron Newsroom
     layer: chips
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 0
     last_failed_count: 0
     last_unknown_time_count: 0
@@ -92,17 +91,17 @@ sources:
     layer: infrastructure
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 175
-    success_runs: 173
+    runs: 176
+    success_runs: 174
     failure_runs: 2
-    unknown_time_runs: 168
+    unknown_time_runs: 169
     confirmed_event_runs: 1
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 1
     last_failed_count: 0
     last_unknown_time_count: 1
     last_confirmed_event_count: 0
-    last_success_at: '2026-12-12'
+    last_success_at: '2026-12-13'
     recommendations:
     - 多次缺少发布时间，建议写专项解析器或降级为 background。
     - 近期没有 confirmed_event，继续观察，暂不降级。
@@ -111,12 +110,12 @@ sources:
     layer: models
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 0
     last_failed_count: 0
     last_unknown_time_count: 0
@@ -127,12 +126,12 @@ sources:
     layer: models
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 0
     last_failed_count: 0
     last_unknown_time_count: 0
@@ -143,12 +142,12 @@ sources:
     layer: models
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 0
     last_failed_count: 0
     last_unknown_time_count: 0
@@ -159,17 +158,17 @@ sources:
     layer: models
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 175
-    success_runs: 150
+    runs: 176
+    success_runs: 151
     failure_runs: 2
     unknown_time_runs: 2
     confirmed_event_runs: 24
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 3
     last_failed_count: 0
     last_unknown_time_count: 0
     last_confirmed_event_count: 0
-    last_success_at: '2026-12-12'
+    last_success_at: '2026-12-13'
     recommendations:
     - 近期没有 confirmed_event，继续观察，暂不降级。
   https://deepmind.google/discover/blog:
@@ -177,12 +176,12 @@ sources:
     layer: models
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 0
     last_failed_count: 0
     last_unknown_time_count: 0
@@ -193,12 +192,12 @@ sources:
     layer: models
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 0
     last_failed_count: 0
     last_unknown_time_count: 0
@@ -209,12 +208,12 @@ sources:
     layer: models
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 0
     last_failed_count: 0
     last_unknown_time_count: 0
@@ -225,12 +224,12 @@ sources:
     layer: infrastructure
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 0
     last_failed_count: 0
     last_unknown_time_count: 0
@@ -241,12 +240,12 @@ sources:
     layer: infrastructure
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 0
     last_failed_count: 0
     last_unknown_time_count: 0
@@ -257,12 +256,12 @@ sources:
     layer: infrastructure
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 0
     last_failed_count: 0
     last_unknown_time_count: 0
@@ -273,12 +272,12 @@ sources:
     layer: infrastructure
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 0
     last_failed_count: 0
     last_unknown_time_count: 0
@@ -289,12 +288,12 @@ sources:
     layer: infrastructure
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 0
     failure_runs: 7
     unknown_time_runs: 2
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 0
     last_failed_count: 0
     last_unknown_time_count: 0
@@ -306,12 +305,12 @@ sources:
     layer: applications
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 0
     last_failed_count: 0
     last_unknown_time_count: 0
@@ -322,12 +321,12 @@ sources:
     layer: applications
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 0
     last_failed_count: 0
     last_unknown_time_count: 0
@@ -338,17 +337,17 @@ sources:
     layer: applications
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 175
-    success_runs: 173
+    runs: 176
+    success_runs: 174
     failure_runs: 2
-    unknown_time_runs: 168
+    unknown_time_runs: 169
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 1
     last_failed_count: 0
     last_unknown_time_count: 1
     last_confirmed_event_count: 0
-    last_success_at: '2026-12-12'
+    last_success_at: '2026-12-13'
     recommendations:
     - 多次缺少发布时间，建议写专项解析器或降级为 background。
     - 近期没有 confirmed_event，继续观察，暂不降级。
@@ -357,17 +356,17 @@ sources:
     layer: applications
     source_group: discovery
     first_seen_at: '2026-06-13'
-    runs: 175
-    success_runs: 172
+    runs: 176
+    success_runs: 173
     failure_runs: 3
-    unknown_time_runs: 175
+    unknown_time_runs: 176
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 1
     last_failed_count: 0
     last_unknown_time_count: 1
     last_confirmed_event_count: 0
-    last_success_at: '2026-12-12'
+    last_success_at: '2026-12-13'
     recommendations:
     - 连续或累计失败偏多，建议检查 URL、超时、反爬或降级为 manual。
   https://huggingface.co/spaces:
@@ -375,17 +374,17 @@ sources:
     layer: applications
     source_group: discovery
     first_seen_at: '2026-06-13'
-    runs: 175
-    success_runs: 172
+    runs: 176
+    success_runs: 173
     failure_runs: 3
-    unknown_time_runs: 170
+    unknown_time_runs: 171
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 1
     last_failed_count: 0
     last_unknown_time_count: 1
     last_confirmed_event_count: 0
-    last_success_at: '2026-12-12'
+    last_success_at: '2026-12-13'
     recommendations:
     - 连续或累计失败偏多，建议检查 URL、超时、反爬或降级为 manual。
   https://www.gevernova.com/news/media-hub:
@@ -393,12 +392,12 @@ sources:
     layer: energy
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 0
     last_failed_count: 0
     last_unknown_time_count: 0
@@ -409,12 +408,12 @@ sources:
     layer: energy
     source_group: capital_event
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 0
     last_failed_count: 0
     last_unknown_time_count: 0
@@ -425,12 +424,12 @@ sources:
     layer: capital
     source_group: capital_event
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 0
     last_failed_count: 0
     last_unknown_time_count: 0
@@ -441,12 +440,12 @@ sources:
     layer: capital
     source_group: capital_event
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 0
     last_failed_count: 0
     last_unknown_time_count: 0
@@ -457,12 +456,12 @@ sources:
     layer: capital
     source_group: capital_event
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 0
     last_failed_count: 0
     last_unknown_time_count: 0
@@ -473,12 +472,12 @@ sources:
     layer: capital
     source_group: capital_event
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 0
     last_failed_count: 0
     last_unknown_time_count: 0
@@ -489,12 +488,12 @@ sources:
     layer: capital
     source_group: capital_event
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 0
     last_failed_count: 0
     last_unknown_time_count: 0
@@ -505,12 +504,12 @@ sources:
     layer: capital
     source_group: capital_event
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 0
     last_failed_count: 0
     last_unknown_time_count: 0
@@ -521,12 +520,12 @@ sources:
     layer: models
     source_group: discovery
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 114
-    failure_runs: 61
-    unknown_time_runs: 175
+    failure_runs: 62
+    unknown_time_runs: 176
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 1
     last_failed_count: 1
     last_unknown_time_count: 1
@@ -539,52 +538,52 @@ sources:
     layer: models
     source_group: discovery
     first_seen_at: '2026-06-13'
-    runs: 175
-    success_runs: 173
+    runs: 176
+    success_runs: 174
     failure_runs: 2
-    unknown_time_runs: 175
+    unknown_time_runs: 176
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 1
     last_failed_count: 0
     last_unknown_time_count: 1
     last_confirmed_event_count: 0
-    last_success_at: '2026-12-12'
+    last_success_at: '2026-12-13'
     recommendations: []
   https://github.com/openai/openai-python/releases:
     company: OpenAI Python Releases
     layer: infrastructure
     source_group: discovery
     first_seen_at: '2026-06-13'
-    runs: 175
-    success_runs: 152
+    runs: 176
+    success_runs: 153
     failure_runs: 5
     unknown_time_runs: 2
     confirmed_event_runs: 34
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 1
     last_failed_count: 0
     last_unknown_time_count: 0
-    last_confirmed_event_count: 1
+    last_confirmed_event_count: 0
     recommendations:
     - 连续或累计失败偏多，建议检查 URL、超时、反爬或降级为 manual。
-    last_success_at: '2026-12-12'
+    last_success_at: '2026-12-13'
   https://github.com/anthropics/claude-code/releases:
     company: Claude Code Releases
     layer: applications
     source_group: discovery
     first_seen_at: '2026-06-13'
-    runs: 175
-    success_runs: 164
+    runs: 176
+    success_runs: 165
     failure_runs: 3
-    unknown_time_runs: 155
+    unknown_time_runs: 156
     confirmed_event_runs: 1
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 1
     last_failed_count: 0
     last_unknown_time_count: 1
     last_confirmed_event_count: 0
-    last_success_at: '2026-12-12'
+    last_success_at: '2026-12-13'
     recommendations:
     - 连续或累计失败偏多，建议检查 URL、超时、反爬或降级为 manual。
   https://help.openai.com/en/articles/6825453-chatgpt-release-notes:
@@ -592,12 +591,12 @@ sources:
     layer: applications
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 0
     last_failed_count: 0
     last_unknown_time_count: 0
@@ -608,12 +607,12 @@ sources:
     layer: applications
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 134
-    failure_runs: 11
+    failure_runs: 12
     unknown_time_runs: 21
     confirmed_event_runs: 10
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 3
     last_failed_count: 3
     last_unknown_time_count: 0
@@ -628,12 +627,12 @@ sources:
     layer: infrastructure
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 0
     last_failed_count: 0
     last_unknown_time_count: 0
@@ -644,17 +643,17 @@ sources:
     layer: chips
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 175
-    success_runs: 173
+    runs: 176
+    success_runs: 174
     failure_runs: 2
     unknown_time_runs: 4
     confirmed_event_runs: 45
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 3
     last_failed_count: 0
     last_unknown_time_count: 0
     last_confirmed_event_count: 0
-    last_success_at: '2026-12-12'
+    last_success_at: '2026-12-13'
     recommendations:
     - 多次缺少发布时间，建议写专项解析器或降级为 background。
     - 近期没有 confirmed_event，继续观察，暂不降级。
@@ -663,12 +662,12 @@ sources:
     layer: infrastructure
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 0
     last_failed_count: 0
     last_unknown_time_count: 0
@@ -679,12 +678,12 @@ sources:
     layer: applications
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 0
     last_failed_count: 0
     last_unknown_time_count: 0
@@ -695,12 +694,12 @@ sources:
     layer: chips
     source_group: background
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 0
     last_failed_count: 0
     last_unknown_time_count: 0
@@ -711,12 +710,12 @@ sources:
     layer: infrastructure
     source_group: discovery
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 110
     failure_runs: 4
     unknown_time_runs: 3
     confirmed_event_runs: 20
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 0
     last_failed_count: 0
     last_unknown_time_count: 0
@@ -729,17 +728,17 @@ sources:
     layer: infrastructure
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 175
-    success_runs: 170
+    runs: 176
+    success_runs: 171
     failure_runs: 2
     unknown_time_runs: 2
     confirmed_event_runs: 33
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 3
     last_failed_count: 0
     last_unknown_time_count: 0
     last_confirmed_event_count: 0
-    last_success_at: '2026-12-12'
+    last_success_at: '2026-12-13'
     recommendations:
     - 近期没有 confirmed_event，继续观察，暂不降级。
   https://developers.googleblog.com:
@@ -747,17 +746,17 @@ sources:
     layer: infrastructure
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 175
-    success_runs: 172
+    runs: 176
+    success_runs: 173
     failure_runs: 2
     unknown_time_runs: 2
     confirmed_event_runs: 21
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 3
     last_failed_count: 0
     last_unknown_time_count: 0
     last_confirmed_event_count: 0
-    last_success_at: '2026-12-12'
+    last_success_at: '2026-12-13'
     recommendations:
     - 近期没有 confirmed_event，继续观察，暂不降级。
   https://techcrunch.com/category/artificial-intelligence:
@@ -765,12 +764,12 @@ sources:
     layer: applications
     source_group: discovery
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 149
-    failure_runs: 26
-    unknown_time_runs: 159
+    failure_runs: 27
+    unknown_time_runs: 160
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 1
     last_failed_count: 1
     last_unknown_time_count: 1
@@ -783,12 +782,12 @@ sources:
     layer: energy
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 0
-    failure_runs: 175
-    unknown_time_runs: 175
+    failure_runs: 176
+    unknown_time_runs: 176
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 1
     last_failed_count: 1
     last_unknown_time_count: 1
@@ -802,12 +801,12 @@ sources:
     layer: models
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 28
     failure_runs: 2
     unknown_time_runs: 2
     confirmed_event_runs: 4
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 0
     last_failed_count: 0
     last_unknown_time_count: 0
@@ -819,12 +818,12 @@ sources:
     layer: models
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 0
-    failure_runs: 174
-    unknown_time_runs: 174
+    failure_runs: 175
+    unknown_time_runs: 175
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 1
     last_failed_count: 1
     last_unknown_time_count: 1
@@ -838,12 +837,12 @@ sources:
     layer: models
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 175
-    success_runs: 172
+    runs: 176
+    success_runs: 173
     failure_runs: 2
-    unknown_time_runs: 73
+    unknown_time_runs: 74
     confirmed_event_runs: 10
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 1
     last_failed_count: 0
     last_unknown_time_count: 1
@@ -851,18 +850,18 @@ sources:
     recommendations:
     - 多次缺少发布时间，建议写专项解析器或降级为 background。
     - 近期没有 confirmed_event，继续观察，暂不降级。
-    last_success_at: '2026-12-12'
+    last_success_at: '2026-12-13'
   https://www.coreweave.com/blog:
     company: CoreWeave Blog
     layer: infrastructure
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 175
-    success_runs: 78
+    runs: 176
+    success_runs: 79
     failure_runs: 2
-    unknown_time_runs: 74
+    unknown_time_runs: 75
     confirmed_event_runs: 1
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 1
     last_failed_count: 0
     last_unknown_time_count: 1
@@ -870,38 +869,37 @@ sources:
     recommendations:
     - 多次缺少发布时间，建议写专项解析器或降级为 background。
     - 近期没有 confirmed_event，继续观察，暂不降级。
-    last_success_at: '2026-12-12'
+    last_success_at: '2026-12-13'
   https://news.skhynix.com:
     company: SK Hynix Newsroom
     layer: chips
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 175
-    success_runs: 135
+    runs: 176
+    success_runs: 136
     failure_runs: 14
     unknown_time_runs: 15
-    confirmed_event_runs: 55
-    last_checked_at: '2026-12-12'
+    confirmed_event_runs: 56
+    last_checked_at: '2026-12-13'
     last_item_count: 1
     last_failed_count: 0
     last_unknown_time_count: 0
-    last_confirmed_event_count: 0
+    last_confirmed_event_count: 1
     recommendations:
     - 连续或累计失败偏多，建议检查 URL、超时、反爬或降级为 manual。
     - 多次缺少发布时间，建议写专项解析器或降级为 background。
-    - 近期没有 confirmed_event，继续观察，暂不降级。
-    last_success_at: '2026-12-12'
+    last_success_at: '2026-12-13'
   https://semiconductor.samsung.com/news-events/news:
     company: Samsung Semiconductor Newsroom
     layer: chips
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 175
+    runs: 176
     success_runs: 14
     failure_runs: 2
     unknown_time_runs: 2
     confirmed_event_runs: 2
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 0
     last_failed_count: 0
     last_unknown_time_count: 0
@@ -913,15 +911,15 @@ sources:
     layer: applications
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 172
+    runs: 173
     success_runs: 58
-    failure_runs: 113
-    unknown_time_runs: 113
+    failure_runs: 114
+    unknown_time_runs: 114
     confirmed_event_runs: 3
-    last_checked_at: '2026-12-12'
-    last_item_count: 2
-    last_failed_count: 0
-    last_unknown_time_count: 0
+    last_checked_at: '2026-12-13'
+    last_item_count: 1
+    last_failed_count: 1
+    last_unknown_time_count: 1
     last_confirmed_event_count: 0
     recommendations:
     - 连续或累计失败偏多，建议检查 URL、超时、反爬或降级为 manual。
@@ -933,12 +931,12 @@ sources:
     layer: chips
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 172
-    success_runs: 170
+    runs: 173
+    success_runs: 171
     failure_runs: 1
-    unknown_time_runs: 171
+    unknown_time_runs: 172
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 1
     last_failed_count: 0
     last_unknown_time_count: 1
@@ -946,36 +944,36 @@ sources:
     recommendations:
     - 多次缺少发布时间，建议写专项解析器或降级为 background。
     - 近期没有 confirmed_event，继续观察，暂不降级。
-    last_success_at: '2026-12-12'
+    last_success_at: '2026-12-13'
   https://cursor.com/changelog:
     company: Cursor Changelog
     layer: applications
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 172
-    success_runs: 104
+    runs: 173
+    success_runs: 105
     failure_runs: 1
     unknown_time_runs: 1
     confirmed_event_runs: 16
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 3
     last_failed_count: 0
     last_unknown_time_count: 0
     last_confirmed_event_count: 0
     recommendations:
     - 近期没有 confirmed_event，继续观察，暂不降级。
-    last_success_at: '2026-12-12'
+    last_success_at: '2026-12-13'
   https://www.se.com/ww/en/about-us/newsroom:
     company: Schneider Electric Newsroom
     layer: energy
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 172
+    runs: 173
     success_runs: 0
-    failure_runs: 171
-    unknown_time_runs: 171
+    failure_runs: 172
+    unknown_time_runs: 172
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 1
     last_failed_count: 1
     last_unknown_time_count: 1
@@ -989,12 +987,12 @@ sources:
     layer: capital
     source_group: capital_event
     first_seen_at: '2026-06-13'
-    runs: 172
+    runs: 173
     success_runs: 0
     failure_runs: 0
     unknown_time_runs: 0
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 0
     last_failed_count: 0
     last_unknown_time_count: 0
@@ -1005,12 +1003,12 @@ sources:
     layer: models
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 172
-    success_runs: 149
+    runs: 173
+    success_runs: 150
     failure_runs: 2
     unknown_time_runs: 4
     confirmed_event_runs: 15
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 3
     last_failed_count: 0
     last_unknown_time_count: 0
@@ -1018,18 +1016,18 @@ sources:
     recommendations:
     - 多次缺少发布时间，建议写专项解析器或降级为 background。
     - 近期没有 confirmed_event，继续观察，暂不降级。
-    last_success_at: '2026-12-12'
+    last_success_at: '2026-12-13'
   https://blogs.oracle.com/cloud-infrastructure:
     company: Oracle Cloud Infrastructure Blog
     layer: infrastructure
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 172
+    runs: 173
     success_runs: 0
-    failure_runs: 171
-    unknown_time_runs: 171
+    failure_runs: 172
+    unknown_time_runs: 172
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 1
     last_failed_count: 1
     last_unknown_time_count: 1
@@ -1043,32 +1041,32 @@ sources:
     layer: infrastructure
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 172
-    success_runs: 108
+    runs: 173
+    success_runs: 109
     failure_runs: 1
     unknown_time_runs: 1
     confirmed_event_runs: 13
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 2
     last_failed_count: 0
     last_unknown_time_count: 0
     last_confirmed_event_count: 0
     recommendations:
     - 近期没有 confirmed_event，继续观察，暂不降级。
-    last_success_at: '2026-12-12'
+    last_success_at: '2026-12-13'
   https://www.marvell.com/company/newsroom.html:
     company: Marvell Newsroom
     layer: chips
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 172
+    runs: 173
     success_runs: 167
-    failure_runs: 4
-    unknown_time_runs: 171
+    failure_runs: 5
+    unknown_time_runs: 172
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 1
-    last_failed_count: 0
+    last_failed_count: 1
     last_unknown_time_count: 1
     last_confirmed_event_count: 0
     recommendations:
@@ -1081,30 +1079,30 @@ sources:
     layer: chips
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 172
-    success_runs: 160
+    runs: 173
+    success_runs: 161
     failure_runs: 1
     unknown_time_runs: 1
     confirmed_event_runs: 15
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 1
     last_failed_count: 0
     last_unknown_time_count: 0
     last_confirmed_event_count: 0
     recommendations:
     - 近期没有 confirmed_event，继续观察，暂不降级。
-    last_success_at: '2026-12-12'
+    last_success_at: '2026-12-13'
   https://www.servicenow.com/company/media/press-room.html:
     company: ServiceNow Newsroom
     layer: applications
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 172
+    runs: 173
     success_runs: 0
-    failure_runs: 171
-    unknown_time_runs: 171
+    failure_runs: 172
+    unknown_time_runs: 172
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 1
     last_failed_count: 1
     last_unknown_time_count: 1
@@ -1118,14 +1116,14 @@ sources:
     layer: applications
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 172
+    runs: 173
     success_runs: 104
-    failure_runs: 1
+    failure_runs: 2
     unknown_time_runs: 1
     confirmed_event_runs: 9
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 3
-    last_failed_count: 0
+    last_failed_count: 1
     last_unknown_time_count: 0
     last_confirmed_event_count: 0
     recommendations:
@@ -1136,30 +1134,30 @@ sources:
     layer: applications
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 172
-    success_runs: 10
+    runs: 173
+    success_runs: 11
     failure_runs: 1
     unknown_time_runs: 1
     confirmed_event_runs: 2
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 1
     last_failed_count: 0
     last_unknown_time_count: 0
     last_confirmed_event_count: 0
     recommendations:
     - 近期没有 confirmed_event，继续观察，暂不降级。
-    last_success_at: '2026-12-12'
+    last_success_at: '2026-12-13'
   https://www.palantir.com/newsroom:
     company: Palantir Newsroom
     layer: applications
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 172
-    success_runs: 170
+    runs: 173
+    success_runs: 171
     failure_runs: 1
-    unknown_time_runs: 171
+    unknown_time_runs: 172
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 1
     last_failed_count: 0
     last_unknown_time_count: 1
@@ -1167,18 +1165,18 @@ sources:
     recommendations:
     - 多次缺少发布时间，建议写专项解析器或降级为 background。
     - 近期没有 confirmed_event，继续观察，暂不降级。
-    last_success_at: '2026-12-12'
+    last_success_at: '2026-12-13'
   https://www.constellationenergy.com/newsroom.html:
     company: Constellation Newsroom
     layer: energy
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 172
+    runs: 173
     success_runs: 5
     failure_runs: 1
     unknown_time_runs: 1
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 0
     last_failed_count: 0
     last_unknown_time_count: 0
@@ -1190,12 +1188,12 @@ sources:
     layer: energy
     source_group: core_watchlist
     first_seen_at: '2026-06-13'
-    runs: 172
+    runs: 173
     success_runs: 0
-    failure_runs: 171
-    unknown_time_runs: 171
+    failure_runs: 172
+    unknown_time_runs: 172
     confirmed_event_runs: 0
-    last_checked_at: '2026-12-12'
+    last_checked_at: '2026-12-13'
     last_item_count: 1
     last_failed_count: 1
     last_unknown_time_count: 1
@@ -1204,4 +1202,4 @@ sources:
     - 连续或累计失败偏多，建议检查 URL、超时、反爬或降级为 manual。
     - 多次缺少发布时间，建议写专项解析器或降级为 background。
     - 近期没有 confirmed_event，继续观察，暂不降级。
-updated_at: '2026-12-12T23:55:28'
+updated_at: '2026-12-13T22:49:55'
