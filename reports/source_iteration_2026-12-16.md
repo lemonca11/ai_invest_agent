@@ -21,6 +21,7 @@
 - **AMD Press Releases**：连续或累计失败偏多，建议检查 URL、超时、反爬或降级为 manual。；多次缺少发布时间，建议写专项解析器或降级为 background。
 - **ASML Press Releases**：连续或累计失败偏多，建议检查 URL、超时、反爬或降级为 manual。；多次缺少发布时间，建议写专项解析器或降级为 background。；近期没有 confirmed_event，继续观察，暂不降级。
 - **OpenAI API Changelog**：多次缺少发布时间，建议写专项解析器或降级为 background。；近期没有 confirmed_event，继续观察，暂不降级。
+- **Anthropic News**：近期没有 confirmed_event，继续观察，暂不降级。
 - **Azure OpenAI What's New**：连续或累计失败偏多，建议检查 URL、超时、反爬或降级为 manual。
 - **OpenAI Apps SDK Changelog**：多次缺少发布时间，建议写专项解析器或降级为 background。；近期没有 confirmed_event，继续观察，暂不降级。
 - **GitHub Trending**：连续或累计失败偏多，建议检查 URL、超时、反爬或降级为 manual。
@@ -29,15 +30,14 @@
 - **OpenAI Python Releases**：连续或累计失败偏多，建议检查 URL、超时、反爬或降级为 manual。
 - **Claude Code Releases**：连续或累计失败偏多，建议检查 URL、超时、反爬或降级为 manual。
 - **Anthropic Claude Release Notes**：连续或累计失败偏多，建议检查 URL、超时、反爬或降级为 manual。；多次缺少发布时间，建议写专项解析器或降级为 background。；近期没有 confirmed_event，继续观察，暂不降级。
-- **NVIDIA Developer Blog**：多次缺少发布时间，建议写专项解析器或降级为 background。
+- **NVIDIA Developer Blog**：多次缺少发布时间，建议写专项解析器或降级为 background。；近期没有 confirmed_event，继续观察，暂不降级。
 - **OpenAI Node Releases**：连续或累计失败偏多，建议检查 URL、超时、反爬或降级为 manual。
+- **Google Cloud Release Notes**：近期没有 confirmed_event，继续观察，暂不降级。
+- **Google Developers Blog**：近期没有 confirmed_event，继续观察，暂不降级。
 - **TechCrunch AI**：连续或累计失败偏多，建议检查 URL、超时、反爬或降级为 manual。
 - **Eaton News**：连续或累计失败偏多，建议检查 URL、超时、反爬或降级为 manual。；多次缺少发布时间，建议写专项解析器或降级为 background。；近期没有 confirmed_event，继续观察，暂不降级。
 - **xAI News**：连续或累计失败偏多，建议检查 URL、超时、反爬或降级为 manual。；多次缺少发布时间，建议写专项解析器或降级为 background。；近期没有 confirmed_event，继续观察，暂不降级。
 - **Mistral AI News**：多次缺少发布时间，建议写专项解析器或降级为 background。；近期没有 confirmed_event，继续观察，暂不降级。
-- **CoreWeave Blog**：多次缺少发布时间，建议写专项解析器或降级为 background。；近期没有 confirmed_event，继续观察，暂不降级。
-- **SK Hynix Newsroom**：连续或累计失败偏多，建议检查 URL、超时、反爬或降级为 manual。；多次缺少发布时间，建议写专项解析器或降级为 background。
-- **Perplexity Blog**：连续或累计失败偏多，建议检查 URL、超时、反爬或降级为 manual。；多次缺少发布时间，建议写专项解析器或降级为 background。
 
 ## 5. 本次自动写入
 
