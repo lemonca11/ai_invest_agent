@@ -1,5 +1,5 @@
-updated_at: '2026-12-20T14:54:10'
-date: '2026-12-20'
+updated_at: '2026-12-21T15:40:46'
+date: '2026-12-21'
 policy:
   auto_promote_candidate: Official or stable high-score source; safe to add after
     review or with --apply-official.
