@@ -176,7 +176,7 @@
       "high_volume_avg_return_pct": "1.2535015363529725",
       "state": "趋势强",
       "playbook": "优先观察回踩 20 日线是否缩量企稳。",
-      "score": 93.4375
+      "score": 93.125
     },
     {
       "name": "Cisco",
@@ -199,7 +199,7 @@
       "high_volume_avg_return_pct": "-0.11054910864379819",
       "state": "趋势强",
       "playbook": "优先观察回踩 20 日线是否缩量企稳。",
-      "score": 91.484375
+      "score": 91.171875
     },
     {
       "name": "Palo Alto Networks",
@@ -222,7 +222,7 @@
       "high_volume_avg_return_pct": "3.2291669574564876",
       "state": "强趋势过热",
       "playbook": "等待缩量回踩或放量续强，避免追高。",
-      "score": 87.8125
+      "score": 87.5
     },
     {
       "name": "Palantir",
@@ -245,7 +245,7 @@
       "high_volume_avg_return_pct": "3.9154085145137176",
       "state": "趋势强",
       "playbook": "优先观察回踩 20 日线是否缩量企稳。",
-      "score": 84.6875
+      "score": 84.375
     },
     {
       "name": "Broadcom",
@@ -268,7 +268,7 @@
       "high_volume_avg_return_pct": "-0.12642873165224847",
       "state": "趋势强",
       "playbook": "优先观察回踩 20 日线是否缩量企稳。",
-      "score": 84.609375
+      "score": 84.296875
     },
     {
       "name": "Cloudflare",
@@ -291,7 +291,7 @@
       "high_volume_avg_return_pct": "4.552568586161337",
       "state": "趋势强",
       "playbook": "优先观察回踩 20 日线是否缩量企稳。",
-      "score": 83.59375
+      "score": 83.28125
     },
     {
       "name": "Zscaler",
@@ -314,7 +314,7 @@
       "high_volume_avg_return_pct": "1.4350296081417635",
       "state": "趋势强",
       "playbook": "优先观察回踩 20 日线是否缩量企稳。",
-      "score": 82.421875
+      "score": 82.109375
     },
     {
       "name": "Meta",
@@ -337,7 +337,7 @@
       "high_volume_avg_return_pct": "1.1214098781845254",
       "state": "趋势强",
       "playbook": "优先观察回踩 20 日线是否缩量企稳。",
-      "score": 76.09375
+      "score": 75.78125
     },
     {
       "name": "CoreWeave",
@@ -360,7 +360,7 @@
       "high_volume_avg_return_pct": "1.0005759894431268",
       "state": "趋势强",
       "playbook": "优先观察回踩 20 日线是否缩量企稳。",
-      "score": 75.546875
+      "score": 75.234375
     },
     {
       "name": "NetApp",
@@ -383,7 +383,7 @@
       "high_volume_avg_return_pct": "2.5535691689329822",
       "state": "趋势强",
       "playbook": "优先观察回踩 20 日线是否缩量企稳。",
-      "score": 75.15625
+      "score": 74.84375
     },
     {
       "name": "Vistra",
@@ -406,7 +406,7 @@
       "high_volume_avg_return_pct": "-1.3654306893123878",
       "state": "趋势强",
       "playbook": "优先观察回踩 20 日线是否缩量企稳。",
-      "score": 74.765625
+      "score": 74.453125
     },
     {
       "name": "CrowdStrike",
@@ -429,7 +429,7 @@
       "high_volume_avg_return_pct": "2.9509685763240685",
       "state": "趋势强",
       "playbook": "优先观察回踩 20 日线是否缩量企稳。",
-      "score": 73.046875
+      "score": 72.734375
     },
     {
       "name": "Amazon",
@@ -452,7 +452,7 @@
       "high_volume_avg_return_pct": "1.149570770511671",
       "state": "趋势强",
       "playbook": "优先观察回踩 20 日线是否缩量企稳。",
-      "score": 71.71875
+      "score": 71.40625
     },
     {
       "name": "Western Digital",
@@ -475,7 +475,7 @@
       "high_volume_avg_return_pct": "-3.631858508957438",
       "state": "趋势强",
       "playbook": "优先观察回踩 20 日线是否缩量企稳。",
-      "score": 69.765625
+      "score": 69.453125
     },
     {
       "name": "Constellation Energy",
@@ -498,7 +498,7 @@
       "high_volume_avg_return_pct": "-0.005815558520216868",
       "state": "趋势强",
       "playbook": "优先观察回踩 20 日线是否缩量企稳。",
-      "score": 69.0625
+      "score": 68.75
     },
     {
       "name": "GitLab",
@@ -521,7 +521,7 @@
       "high_volume_avg_return_pct": "2.2249250325704586",
       "state": "趋势强",
       "playbook": "优先观察回踩 20 日线是否缩量企稳。",
-      "score": 68.4375
+      "score": 68.125
     },
     {
       "name": "AMD",
@@ -544,7 +544,7 @@
       "high_volume_avg_return_pct": "-2.185716137906428",
       "state": "趋势强",
       "playbook": "优先观察回踩 20 日线是否缩量企稳。",
-      "score": 65.46875
+      "score": 65.15625
     },
     {
       "name": "Seagate",
@@ -567,7 +567,7 @@
       "high_volume_avg_return_pct": "-0.8284103929563233",
       "state": "趋势强",
       "playbook": "优先观察回踩 20 日线是否缩量企稳。",
-      "score": 64.6875
+      "score": 64.375
     },
     {
       "name": "Quanta Services",
@@ -590,7 +590,7 @@
       "high_volume_avg_return_pct": "-0.5052732465936336",
       "state": "趋势强",
       "playbook": "优先观察回踩 20 日线是否缩量企稳。",
-      "score": 64.375
+      "score": 64.0625
     },
     {
       "name": "Lumentum",
@@ -613,7 +613,7 @@
       "high_volume_avg_return_pct": "-1.520995707104405",
       "state": "中性观察",
       "playbook": "等待价格和成交量给出更明确方向。",
-      "score": 60.703125
+      "score": 60.390625
     },
     {
       "name": "Amphenol",
@@ -636,7 +636,7 @@
       "high_volume_avg_return_pct": "1.7914793185455233",
       "state": "趋势强",
       "playbook": "优先观察回踩 20 日线是否缩量企稳。",
-      "score": 58.75
+      "score": 58.4375
     },
     {
       "name": "Snowflake",
@@ -659,7 +659,7 @@
       "high_volume_avg_return_pct": "3.9182277479117915",
       "state": "趋势强",
       "playbook": "优先观察回踩 20 日线是否缩量企稳。",
-      "score": 58.515625
+      "score": 58.203125
     },
     {
       "name": "Southern Company",
@@ -682,7 +682,7 @@
       "high_volume_avg_return_pct": "-0.02491683402398373",
       "state": "中性观察",
       "playbook": "等待价格和成交量给出更明确方向。",
-      "score": 57.578125
+      "score": 57.265625
     },
     {
       "name": "ASML",
@@ -705,7 +705,7 @@
       "high_volume_avg_return_pct": "-2.0552859641253494",
       "state": "中性观察",
       "playbook": "等待价格和成交量给出更明确方向。",
-      "score": 56.328125
+      "score": 56.015625
     },
     {
       "name": "Oracle",
@@ -728,7 +728,7 @@
       "high_volume_avg_return_pct": "-1.8731063467677125",
       "state": "趋势强",
       "playbook": "优先观察回踩 20 日线是否缩量企稳。",
-      "score": 55.46875
+      "score": 55.15625
     },
     {
       "name": "Duke Energy",
@@ -751,7 +751,7 @@
       "high_volume_avg_return_pct": "-0.2598334238179456",
       "state": "中性观察",
       "playbook": "等待价格和成交量给出更明确方向。",
-      "score": 55.46875
+      "score": 55.15625
     },
     {
       "name": "Hubbell",
@@ -764,9 +764,9 @@
       "ret_60d_pct": -4.175767600590275,
       "above_ma20_pct": 2.605142792887416,
       "above_ma50_pct": 2.449513311073548,
-      "volume": "221929",
-      "volume_vs_20d_pct": -52.18787816245336,
-      "dollar_volume": 99308791.35818481,
+      "volume": "221889",
+      "volume_vs_20d_pct": -52.19628973974664,
+      "dollar_volume": 99290892.15774536,
       "current_drawdown_pct": -17.0396190448602,
       "last20_volatility_pct": "2.1796010287733774",
       "accumulation_days": 3,
@@ -774,7 +774,7 @@
       "high_volume_avg_return_pct": "-0.6493045168029066",
       "state": "趋势强",
       "playbook": "优先观察回踩 20 日线是否缩量企稳。",
-      "score": 55.0
+      "score": 54.6875
     },
     {
       "name": "GE Vernova",
@@ -797,7 +797,7 @@
       "high_volume_avg_return_pct": "-2.9743504792983018",
       "state": "趋势强",
       "playbook": "优先观察回踩 20 日线是否缩量企稳。",
-      "score": 54.21875
+      "score": 53.90625
     },
     {
       "name": "Google",
@@ -820,7 +820,7 @@
       "high_volume_avg_return_pct": "-1.7435139731690128",
       "state": "中性观察",
       "playbook": "等待价格和成交量给出更明确方向。",
-      "score": 53.671875
+      "score": 53.359375
     },
     {
       "name": "American Electric Power",
@@ -843,7 +843,7 @@
       "high_volume_avg_return_pct": "0.007752528794768149",
       "state": "中性观察",
       "playbook": "等待价格和成交量给出更明确方向。",
-      "score": 53.59375
+      "score": 53.28125
     },
     {
       "name": "Coherent",
@@ -866,7 +866,7 @@
       "high_volume_avg_return_pct": "1.28534620403317",
       "state": "短线整理",
       "playbook": "看 50 日线是否守住，以及放量日方向。",
-      "score": 53.28125
+      "score": 52.96875
     },
     {
       "name": "Dominion Energy",
@@ -889,7 +889,7 @@
       "high_volume_avg_return_pct": "0.05903241170898965",
       "state": "中性观察",
       "playbook": "等待价格和成交量给出更明确方向。",
-      "score": 52.1875
+      "score": 51.875
     },
     {
       "name": "NextEra Energy",
@@ -912,7 +912,7 @@
       "high_volume_avg_return_pct": "0.6177849385156142",
       "state": "中性观察",
       "playbook": "等待价格和成交量给出更明确方向。",
-      "score": 51.40625
+      "score": 51.09375
     },
     {
       "name": "Datadog",
@@ -935,7 +935,7 @@
       "high_volume_avg_return_pct": "-0.09507859811318242",
       "state": "中性观察",
       "playbook": "等待价格和成交量给出更明确方向。",
-      "score": 50.46875
+      "score": 50.15625
     },
     {
       "name": "Arm",
@@ -958,7 +958,30 @@
       "high_volume_avg_return_pct": "3.0368645302800172",
       "state": "趋势强",
       "playbook": "优先观察回踩 20 日线是否缩量企稳。",
-      "score": 50.390625
+      "score": 50.078125
+    },
+    {
+      "name": "Schneider Electric",
+      "symbol": "SBGSY",
+      "market_cap": 176910000000.0,
+      "last_date": "2026-12-28",
+      "last_close": 50.54999923706055,
+      "day_return_pct": 0.019782986450511686,
+      "ret_20d_pct": 4.550156840474329,
+      "ret_60d_pct": -23.397483143708364,
+      "above_ma20_pct": 2.213098666299129,
+      "above_ma50_pct": -1.4639108365493536,
+      "volume": "789900",
+      "volume_vs_20d_pct": 12.26150293124888,
+      "dollar_volume": 39929444.397354126,
+      "current_drawdown_pct": -29.340231213096114,
+      "last20_volatility_pct": "1.4553545672765258",
+      "accumulation_days": 3,
+      "distribution_days": 9,
+      "high_volume_avg_return_pct": "-0.5546931588816112",
+      "state": "中性观察",
+      "playbook": "等待价格和成交量给出更明确方向。",
+      "score": 49.453125
     },
     {
       "name": "Core Scientific",
@@ -981,7 +1004,7 @@
       "high_volume_avg_return_pct": "-0.1559238177555211",
       "state": "中性观察",
       "playbook": "等待价格和成交量给出更明确方向。",
-      "score": 47.734375
+      "score": 47.421875
     },
     {
       "name": "DigitalOcean",
@@ -1004,7 +1027,7 @@
       "high_volume_avg_return_pct": "-1.058726815497573",
       "state": "中性观察",
       "playbook": "等待价格和成交量给出更明确方向。",
-      "score": 46.015625
+      "score": 45.703125
     },
     {
       "name": "Micron",
@@ -1027,7 +1050,7 @@
       "high_volume_avg_return_pct": "-1.0875698183204454",
       "state": "中性观察",
       "playbook": "等待价格和成交量给出更明确方向。",
-      "score": 45.9375
+      "score": 45.625
     },
     {
       "name": "Eaton",
@@ -1050,7 +1073,7 @@
       "high_volume_avg_return_pct": "-1.176000402818774",
       "state": "中性观察",
       "playbook": "等待价格和成交量给出更明确方向。",
-      "score": 43.046875
+      "score": 42.734375
     },
     {
       "name": "Vertiv",
@@ -1073,7 +1096,7 @@
       "high_volume_avg_return_pct": "-4.012740867806925",
       "state": "中性观察",
       "playbook": "等待价格和成交量给出更明确方向。",
-      "score": 41.484375
+      "score": 41.171875
     },
     {
       "name": "Microsoft",
@@ -1096,7 +1119,7 @@
       "high_volume_avg_return_pct": "2.9428838890705182",
       "state": "中性观察",
       "playbook": "等待价格和成交量给出更明确方向。",
-      "score": 41.25
+      "score": 40.9375
     },
     {
       "name": "Ciena",
@@ -1119,7 +1142,7 @@
       "high_volume_avg_return_pct": "-3.9972962049891945",
       "state": "中性观察",
       "playbook": "等待价格和成交量给出更明确方向。",
-      "score": 40.625
+      "score": 40.3125
     },
     {
       "name": "Marvell",
@@ -1140,29 +1163,6 @@
       "accumulation_days": 3,
       "distribution_days": 8,
       "high_volume_avg_return_pct": "0.9697848808009044",
-      "state": "中性观察",
-      "playbook": "等待价格和成交量给出更明确方向。",
-      "score": 40.234375
-    },
-    {
-      "name": "Schneider Electric",
-      "symbol": "SBGSY",
-      "market_cap": 176910000000.0,
-      "last_date": "2026-12-28",
-      "last_close": 50.529998779296875,
-      "day_return_pct": -0.01979053432782374,
-      "ret_20d_pct": 4.508790845862398,
-      "ret_60d_pct": -23.427791460742952,
-      "above_ma20_pct": 2.1747233853719017,
-      "above_ma50_pct": -1.5021293063855246,
-      "volume": "141677",
-      "volume_vs_20d_pct": -78.89242005360884,
-      "dollar_volume": 7158938.637054443,
-      "current_drawdown_pct": -29.368188240643946,
-      "last20_volatility_pct": "1.455686314886336",
-      "accumulation_days": 3,
-      "distribution_days": 9,
-      "high_volume_avg_return_pct": "-0.5546931588816112",
       "state": "中性观察",
       "playbook": "等待价格和成交量给出更明确方向。",
       "score": 39.921875
@@ -1188,7 +1188,7 @@
       "high_volume_avg_return_pct": "-3.4697431230912685",
       "state": "中性观察",
       "playbook": "等待价格和成交量给出更明确方向。",
-      "score": 38.515625
+      "score": 38.203125
     },
     {
       "name": "MongoDB",
@@ -1211,7 +1211,7 @@
       "high_volume_avg_return_pct": "-1.3289429581396803",
       "state": "中性观察",
       "playbook": "等待价格和成交量给出更明确方向。",
-      "score": 35.46875
+      "score": 35.15625
     },
     {
       "name": "Adobe",
@@ -1234,7 +1234,7 @@
       "high_volume_avg_return_pct": "-0.322727034670002",
       "state": "中性观察",
       "playbook": "等待价格和成交量给出更明确方向。",
-      "score": 33.90625
+      "score": 33.59375
     },
     {
       "name": "Intel",
@@ -1257,7 +1257,7 @@
       "high_volume_avg_return_pct": "-1.1814502127541067",
       "state": "中性观察",
       "playbook": "等待价格和成交量给出更明确方向。",
-      "score": 33.28125
+      "score": 32.96875
     },
     {
       "name": "KLA",
@@ -1280,7 +1280,30 @@
       "high_volume_avg_return_pct": "-3.7357339327256254",
       "state": "中性观察",
       "playbook": "等待价格和成交量给出更明确方向。",
-      "score": 33.28125
+      "score": 32.96875
+    },
+    {
+      "name": "ASM International",
+      "symbol": "ASMIY",
+      "market_cap": 0.0,
+      "last_date": "2026-12-28",
+      "last_close": 677.1900024414062,
+      "day_return_pct": 2.140271861448917,
+      "ret_20d_pct": -0.943480789425144,
+      "ret_60d_pct": -33.44308495497768,
+      "above_ma20_pct": -0.1769625955462817,
+      "above_ma50_pct": -7.937803057910287,
+      "volume": "22400",
+      "volume_vs_20d_pct": 39.43355119825709,
+      "dollar_volume": 15169056.0546875,
+      "current_drawdown_pct": -45.54161620897417,
+      "last20_volatility_pct": "2.7217571176991933",
+      "accumulation_days": 7,
+      "distribution_days": 15,
+      "high_volume_avg_return_pct": "-0.09386183234194462",
+      "state": "中性观察",
+      "playbook": "等待价格和成交量给出更明确方向。",
+      "score": 32.578125
     },
     {
       "name": "TSMC",
@@ -1303,7 +1326,7 @@
       "high_volume_avg_return_pct": "-2.0169203089545116",
       "state": "中性观察",
       "playbook": "等待价格和成交量给出更明确方向。",
-      "score": 31.328125
+      "score": 31.015625
     },
     {
       "name": "Astera Labs",
@@ -1326,7 +1349,7 @@
       "high_volume_avg_return_pct": "-2.554575434707587",
       "state": "中性观察",
       "playbook": "等待价格和成交量给出更明确方向。",
-      "score": 30.9375
+      "score": 30.625
     },
     {
       "name": "IREN",
@@ -1349,7 +1372,7 @@
       "high_volume_avg_return_pct": "0.8759702970328687",
       "state": "中性观察",
       "playbook": "等待价格和成交量给出更明确方向。",
-      "score": 29.140625
+      "score": 28.828125
     },
     {
       "name": "Teradyne",
@@ -1372,7 +1395,7 @@
       "high_volume_avg_return_pct": "-5.123162119083766",
       "state": "中性观察",
       "playbook": "等待价格和成交量给出更明确方向。",
-      "score": 28.515625
+      "score": 28.203125
     },
     {
       "name": "NVIDIA",
@@ -1395,7 +1418,7 @@
       "high_volume_avg_return_pct": "-0.7655692019514576",
       "state": "中性观察",
       "playbook": "等待价格和成交量给出更明确方向。",
-      "score": 27.734375
+      "score": 27.421875
     },
     {
       "name": "Nebius",
@@ -1418,7 +1441,7 @@
       "high_volume_avg_return_pct": "-0.36395702604827274",
       "state": "中性观察",
       "playbook": "等待价格和成交量给出更明确方向。",
-      "score": 24.84375
+      "score": 24.53125
     },
     {
       "name": "SanDisk",
@@ -1441,7 +1464,7 @@
       "high_volume_avg_return_pct": "-1.0298143958695292",
       "state": "弱势",
       "playbook": "先等重新站回 20 日线，再看 50 日线。",
-      "score": 23.4375
+      "score": 23.125
     },
     {
       "name": "Applied Digital",
@@ -1464,30 +1487,7 @@
       "high_volume_avg_return_pct": "-1.051952933140527",
       "state": "弱势",
       "playbook": "先等重新站回 20 日线，再看 50 日线。",
-      "score": 22.890625
-    },
-    {
-      "name": "ASM International",
-      "symbol": "ASMIY",
-      "market_cap": 0.0,
-      "last_date": "2026-12-28",
-      "last_close": 677.780029296875,
-      "day_return_pct": 2.229265353978138,
-      "ret_20d_pct": -0.8571741305365199,
-      "ret_60d_pct": -33.38509477917453,
-      "above_ma20_pct": -0.09433270285025275,
-      "above_ma50_pct": -7.859068633863197,
-      "volume": "953",
-      "volume_vs_20d_pct": -93.64355200715016,
-      "dollar_volume": 645924.3679199219,
-      "current_drawdown_pct": -45.494167326347004,
-      "last20_volatility_pct": "2.725531619996089",
-      "accumulation_days": 7,
-      "distribution_days": 15,
-      "high_volume_avg_return_pct": "-0.09386183234194462",
-      "state": "中性观察",
-      "playbook": "等待价格和成交量给出更明确方向。",
-      "score": 22.734375
+      "score": 22.578125
     },
     {
       "name": "Atlassian",
@@ -1510,7 +1510,7 @@
       "high_volume_avg_return_pct": "3.7101033310611804",
       "state": "弱势",
       "playbook": "先等重新站回 20 日线，再看 50 日线。",
-      "score": 22.34375
+      "score": 22.03125
     },
     {
       "name": "Applied Materials",
@@ -1533,7 +1533,7 @@
       "high_volume_avg_return_pct": "-1.7115288167049936",
       "state": "弱势",
       "playbook": "先等重新站回 20 日线，再看 50 日线。",
-      "score": 22.1875
+      "score": 21.875
     },
     {
       "name": "Lam Research",
@@ -1556,7 +1556,7 @@
       "high_volume_avg_return_pct": "-1.046794459511309",
       "state": "中性观察",
       "playbook": "等待价格和成交量给出更明确方向。",
-      "score": 22.109375
+      "score": 21.796875
     },
     {
       "name": "Salesforce",
@@ -1579,7 +1579,7 @@
       "high_volume_avg_return_pct": "2.140315929539057",
       "state": "弱势",
       "playbook": "先等重新站回 20 日线，再看 50 日线。",
-      "score": 19.6875
+      "score": 19.375
     },
     {
       "name": "ServiceNow",
@@ -1602,7 +1602,7 @@
       "high_volume_avg_return_pct": "-1.5058140360034964",
       "state": "中性观察",
       "playbook": "等待价格和成交量给出更明确方向。",
-      "score": 18.28125
+      "score": 17.96875
     },
     {
       "name": "Credo Technology",
@@ -1625,7 +1625,7 @@
       "high_volume_avg_return_pct": "-4.638255815998918",
       "state": "弱势",
       "playbook": "先等重新站回 20 日线，再看 50 日线。",
-      "score": 9.921875
+      "score": 9.609375
     }
   ],
   "summaries": [
@@ -1637,7 +1637,7 @@
       "avg_dollar_volume_20d": 51917541558.821526,
       "avg_dollar_volume_20d_label": "$51.92B",
       "leader": "Meta",
-      "leader_score": 76.09375
+      "leader_score": 75.78125
     },
     {
       "group": "芯片计算",
@@ -1647,17 +1647,17 @@
       "avg_dollar_volume_20d": 70716243220.92696,
       "avg_dollar_volume_20d_label": "$70.72B",
       "leader": "Broadcom",
-      "leader_score": 84.609375
+      "leader_score": 84.296875
     },
     {
       "group": "半导体设备",
       "count": 7,
       "market_cap": 3957580000000.0,
       "market_cap_label": "$3.96T",
-      "avg_dollar_volume_20d": 13597582450.743694,
+      "avg_dollar_volume_20d": 13598308607.328033,
       "avg_dollar_volume_20d_label": "$13.60B",
       "leader": "ASML",
-      "leader_score": 56.328125
+      "leader_score": 56.015625
     },
     {
       "group": "网络互联",
@@ -1667,7 +1667,7 @@
       "avg_dollar_volume_20d": 29309713566.742897,
       "avg_dollar_volume_20d_label": "$29.31B",
       "leader": "Arista Networks",
-      "leader_score": 93.4375
+      "leader_score": 93.125
     },
     {
       "group": "软件",
@@ -1677,7 +1677,7 @@
       "avg_dollar_volume_20d": 25619100235.124855,
       "avg_dollar_volume_20d_label": "$25.62B",
       "leader": "Palo Alto Networks",
-      "leader_score": 87.8125
+      "leader_score": 87.5
     },
     {
       "group": "存储",
@@ -1687,17 +1687,17 @@
       "avg_dollar_volume_20d": 42972228781.12587,
       "avg_dollar_volume_20d_label": "$42.97B",
       "leader": "NetApp",
-      "leader_score": 75.15625
+      "leader_score": 74.84375
     },
     {
       "group": "电力",
       "count": 13,
       "market_cap": 1541650000000.0,
       "market_cap_label": "$1.54T",
-      "avg_dollar_volume_20d": 9736840391.144634,
+      "avg_dollar_volume_20d": 9738478021.472628,
       "avg_dollar_volume_20d_label": "$9.74B",
       "leader": "Vistra",
-      "leader_score": 74.765625
+      "leader_score": 74.453125
     }
   ],
   "correlations": {
